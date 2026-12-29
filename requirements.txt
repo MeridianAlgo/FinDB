@@ -1,6 +1,6 @@
 requests==2.33.0
 beautifulsoup4==4.12.2
-lxml==6.1.0
+lxml==6.2.1
 lxml_html_clean==0.4.9
 pandas==2.1.4
 fastapi==0.104.1
