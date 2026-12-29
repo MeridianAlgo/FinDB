@@ -138,7 +138,7 @@ jobs:
     - name: Clean up old data
       env:
         DATABASE_URL: sqlite:///financial_news.db
-        DATA_RETENTION_DAYS: 90
+        DATA_RETENTION_DAYS: 365
       run: |
         python -c "
         from database import cleanup_old_data
